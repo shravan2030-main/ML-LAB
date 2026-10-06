@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Velora Motors | Premium Cars</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+    <div class="container nav-container">
+
+        <a href="#" class="logo">
+            VELORA<span>.</span>
+        </a>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#cars">Cars</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#cars" class="nav-btn">Browse Cars</a>
+
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
+
+    </div>
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+
+        <div class="hero-text">
+
+            <span class="eyebrow">Premium Automotive Experience</span>
+
+            <h1>
+                Find the car<br>
+                <span>you deserve.</span>
+            </h1>
+
+            <p>
+                Discover premium new and pre-owned vehicles,
+                carefully selected for performance, comfort and style.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#cars" class="btn btn-primary">
+                    Explore Cars
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Us
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SEARCH ================= -->
+
+<section class="search-section">
+
+    <div class="container">
+
+        <div class="search-box">
+
+            <div class="search-field">
+                <label>Brand</label>
+
+                <select id="brandFilter">
+                    <option value="all">All Brands</option>
+                    <option value="BMW">BMW</option>
+                    <option value="Mercedes">Mercedes-Benz</option>
+                    <option value="Audi">Audi</option>
+                    <option value="Porsche">Porsche</option>
+                    <option value="Toyota">Toyota</option>
+                </select>
+            </div>
+
+
+            <div class="search-field">
+                <label>Type</label>
+
+                <select id="typeFilter">
+                    <option value="all">All Types</option>
+                    <option value="Sedan">Sedan</option>
+                    <option value="SUV">SUV</option>
+                    <option value="Coupe">Coupe</option>
+                    <option value="Electric">Electric</option>
+                </select>
+            </div>
+
+
+            <div class="search-field">
+                <label>Budget</label>
+
+                <select id="priceFilter">
+                    <option value="all">Any Price</option>
+                    <option value="5000000">Under ₹50L</option>
+                    <option value="10000000">Under ₹1Cr</option>
+                    <option value="15000000">Under ₹1.5Cr</option>
+                </select>
+            </div>
+
+
+            <button class="search-btn" id="searchBtn">
+                Search Cars
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURED CARS ================= -->
+
+<section class="cars-section" id="cars">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <div>
+                <span class="section-label">Our Collection</span>
+
+                <h2>Featured Cars</h2>
+
+                <p>
+                    Hand-picked vehicles ready for their next owner.
+                </p>
+            </div>
+
+            <span id="carCount" class="car-count">
+                6 Cars
+            </span>
+
+        </div>
+
+
+        <div class="cars-grid" id="carsGrid">
+
+
+            <!-- BMW -->
+
+            <article class="car-card"
+                     data-brand="BMW"
+                     data-type="Sedan"
+                     data-price="7500000">
+
+                <div class="car-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1000&q=80"
+                        alt="BMW 5 Series"
+                    >
+
+                    <span class="badge">Featured</span>
+
+                    <button class="heart-btn">♡</button>
+
+                </div>
+
+                <div class="car-info">
+
+                    <div class="car-meta">
+                        <span>2025</span>
+                        <span>•</span>
+                        <span>Automatic</span>
+                    </div>
+
+                    <h3>BMW 5 Series</h3>
+
+                    <p class="car-description">
+                        Luxury sedan with exceptional performance
+                        and advanced technology.
+                    </p>
+
+                    <div class="car-bottom">
+
+                        <div>
+                            <small>Starting from</small>
+                            <strong>₹75 Lakh</strong>
+                        </div>
+
+                        <button class="details-btn"
+                                data-car="BMW 5 Series">
+                            View
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- MERCEDES -->
+
+            <article class="car-card"
+                     data-brand="Mercedes"
+                     data-type="SUV"
+                     data-price="9800000">
+
+                <div class="car-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1000&q=80"
+                        alt="Mercedes GLE"
+                    >
+
+                    <span class="badge">Popular</span>
+
+                    <button class="heart-btn">♡</button>
+
+                </div>
+
+                <div class="car-info">
+
+                    <div class="car-meta">
+                        <span>2025</span>
+                        <span>•</span>
+                        <span>Automatic</span>
+                    </div>
+
+                    <h3>Mercedes-Benz GLE</h3>
+
+                    <p class="car-description">
+                        Refined luxury SUV combining comfort,
+                        power and sophistication.
+                    </p>
+
+                    <div class="car-bottom">
+
+                        <div>
+                            <small>Starting from</small>
+                            <strong>₹98 Lakh</strong>
+                        </div>
+
+                        <button class="details-btn"
+                                data-car="Mercedes-Benz GLE">
+                            View
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- AUDI -->
+
+            <article class="car-card"
+                     data-brand="Audi"
+                     data-type="Sedan"
+                     data-price="6800000">
+
+                <div class="car-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1000&q=80"
+                        alt="Audi A6"
+                    >
+
+                    <span class="badge">New</span>
+
+                    <button class="heart-btn">♡</button>
+
+                </div>
+
+                <div class="car-info">
+
+                    <div class="car-meta">
+                        <span>2025</span>
+                        <span>•</span>
+                        <span>Automatic</span>
+                    </div>
+
+                    <h3>Audi A6</h3>
+
+                    <p class="car-description">
+                        Sophisticated executive sedan with
+                        modern design and dynamic handling.
+                    </p>
+
+                    <div class="car-bottom">
+
+                        <div>
+                            <small>Starting from</small>
+                            <strong>₹68 Lakh</strong>
+                        </div>
+
+                        <button class="details-btn"
+                                data-car="Audi A6">
+                            View
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PORSCHE -->
+
+            <article class="car-card"
+                     data-brand="Porsche"
+                     data-type="Coupe"
+                     data-price="14500000">
+
+                <div class="car-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80"
+                        alt="Porsche 911"
+                    >
+
+                    <span class="badge">Performance</span>
+
+                    <button class="heart-btn">♡</button>
+
+                </div>
+
+                <div class="car-info">
+
+                    <div class="car-meta">
+                        <span>2025</span>
+                        <span>•</span>
+                        <span>Automatic</span>
+                    </div>
+
+                    <h3>Porsche 911 Carrera</h3>
+
+                    <p class="car-description">
+                        Iconic sports car engineered for
+                        breathtaking performance.
+                    </p>
+
+                    <div class="car-bottom">
+
+                        <div>
+                            <small>Starting from</small>
+                            <strong>₹1.45 Cr</strong>
+                        </div>
+
+                        <button class="details-btn"
+                                data-car="Porsche 911 Carrera">
+                            View
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- TOYOTA -->
+
+            <article class="car-card"
+                     data-brand="Toyota"
+                     data-type="SUV"
+                     data-price="4200000">
+
+                <div class="car-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1559416523-140ddc3d238c?auto=format&fit=crop&w=1000&q=80"
+                        alt="Toyota Land Cruiser"
+                    >
+
+                    <span class="badge">Adventure</span>
+
+                    <button class="heart-btn">♡</button>
+
+                </div>
+
+                <div class="car-info">
+
+                    <div class="car-meta">
+                        <span>2025</span>
+                        <span>•</span>
+                        <span>Automatic</span>
+                    </div>
+
+                    <h3>Toyota Land Cruiser</h3>
+
+                    <p class="car-description">
+                        Legendary off-road capability with
+                        premium everyday comfort.
+                    </p>
+
+                    <div class="car-bottom">
+
+                        <div>
+                            <small>Starting from</small>
+                            <strong>₹42 Lakh</strong>
+                        </div>
+
+                        <button class="details-btn"
+                                data-car="Toyota Land Cruiser">
+                            View
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- ELECTRIC -->
+
+            <article class="car-card"
+                     data-brand="BMW"
+                     data-type="Electric"
+                     data-price="8200000">
+
+                <div class="car-image">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1000&q=80"
+                        alt="BMW Electric"
+                    >
+
+                    <span class="badge">Electric</span>
+
+                    <button class="heart-btn">♡</button>
+
+                </div>
+
+                <div class="car-info">
+
+                    <div class="car-meta">
+                        <span>2025</span>
+                        <span>•</span>
+                        <span>Automatic</span>
+                    </div>
+
+                    <h3>BMW iX</h3>
+
+                    <p class="car-description">
+                        All-electric luxury SUV built for
+                        effortless performance.
+                    </p>
+
+                    <div class="car-bottom">
+
+                        <div>
+                            <small>Starting from</small>
+                            <strong>₹82 Lakh</strong>
+                        </div>
+
+                        <button class="details-btn"
+                                data-car="BMW iX">
+                            View
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <div class="no-results" id="noResults">
+            <h3>No cars found</h3>
+            <p>Try changing your filters.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WHY US ================= -->
+
+<section class="about-section" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1562141961-b2d44d40eab7?auto=format&fit=crop&w=1200&q=80"
+                alt="Luxury car showroom"
+            >
+
+        </div>
+
+
+        <div class="about-content">
+
+            <span class="section-label">
+                Why Velora
+            </span>
+
+            <h2>
+                More than a dealership.
+                <span>It's your next journey.</span>
+            </h2>
+
+            <p>
+                At Velora Motors, we make buying a car simple,
+                transparent and enjoyable. Every vehicle in our
+                collection is carefully inspected and prepared
+                for its next owner.
+            </p>
+
+
+            <div class="features">
+
+                <div class="feature">
+
+                    <div class="feature-icon">
+                        ✓
+                    </div>
+
+                    <div>
+                        <h4>Quality Inspected</h4>
+                        <p>Every vehicle passes our inspection.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="feature">
+
+                    <div class="feature-icon">
+                        ₹
+                    </div>
+
+                    <div>
+                        <h4>Transparent Pricing</h4>
+                        <p>No hidden charges or surprises.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="feature">
+
+                    <div class="feature-icon">
+                        ★
+                    </div>
+
+                    <div>
+                        <h4>Premium Experience</h4>
+                        <p>Personalized assistance from start to finish.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section class="services-section" id="services">
+
+    <div class="container">
+
+        <div class="section-header centered">
+
+            <span class="section-label">
+                Our Services
+            </span>
+
+            <h2>
+                Everything you need.
+            </h2>
+
+            <p>
+                From choosing your car to maintaining it,
+                we've got you covered.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+            <div class="service-card">
+
+                <div class="service-number">01</div>
+
+                <h3>Car Financing</h3>
+
+                <p>
+                    Flexible financing solutions designed
+                    around your budget and lifestyle.
+                </p>
+
+                <a href="#contact">
+                    Learn More →
+                </a>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-number">02</div>
+
+                <h3>Trade-In</h3>
+
+                <p>
+                    Get a fair market valuation for your
+                    existing vehicle and upgrade easily.
+                </p>
+
+                <a href="#contact">
+                    Get Valuation →
+                </a>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-number">03</div>
+
+                <h3>Vehicle Service</h3>
+
+                <p>
+                    Professional maintenance and servicing
+                    by trained automotive specialists.
+                </p>
+
+                <a href="#contact">
+                    Book Service →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TESTIMONIAL ================= -->
+
+<section class="testimonial-section">
+
+    <div class="container">
+
+        <div class="testimonial">
+
+            <div class="quote">
+                “
+            </div>
+
+            <p>
+                Buying my car from Velora was completely different
+                from the usual dealership experience. Everything was
+                transparent, quick and genuinely premium.
+            </p>
+
+            <div class="customer">
+                <div class="avatar">AR</div>
+
+                <div>
+                    <strong>Arjun Rao</strong>
+                    <span>BMW 5 Series Owner</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact-section" id="contact">
+
+    <div class="container contact-grid">
+
+        <div>
+
+            <span class="section-label">
+                Get In Touch
+            </span>
+
+            <h2>
+                Ready for your<br>
+                <span>next drive?</span>
+            </h2>
+
+            <p>
+                Tell us what you're looking for and our
+                team will help you find the perfect car.
+            </p>
+
+            <div class="contact-details">
+
+                <div>
+                    <strong>Showroom</strong>
+                    <span>MG Road, Mumbai, Maharashtra</span>
+                </div>
+
+                <div>
+                    <strong>Phone</strong>
+                    <span>+91 98765 43210</span>
+                </div>
+
+                <div>
+                    <strong>Email</strong>
+                    <span>hello@veloramotors.com</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <form class="contact-form" id="contactForm">
+
+            <h3>Request a Call Back</h3>
+
+            <div class="form-row">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Phone Number"
+                    required
+                >
+
+            </div>
+
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+                required
+            >
+
+
+            <select id="interest" required>
+
+                <option value="">
+                    Interested In
+                </option>
+
+                <option>BMW 5 Series</option>
+                <option>Mercedes-Benz GLE</option>
+                <option>Audi A6</option>
+                <option>Porsche 911 Carrera</option>
+                <option>Toyota Land Cruiser</option>
+                <option>BMW iX</option>
+
+            </select>
+
+
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Tell us what you're looking for..."
+            ></textarea>
+
+
+            <button type="submit" class="btn btn-primary">
+                Send Enquiry
+            </button>
+
+            <p class="form-message" id="formMessage"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container footer-content">
+
+        <div>
+
+            <a href="#" class="logo">
+                VELORA<span>.</span>
+            </a>
+
+            <p>
+                Premium cars. Exceptional journeys.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+            <a href="#cars">Cars</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="container copyright">
+
+        © 2026 Velora Motors. All rights reserved.
+
+    </div>
+
+</footer>
+
+
+<!-- ================= MODAL ================= -->
+
+<div class="modal" id="carModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" id="modalClose">
+            ×
+        </button>
+
+        <span class="section-label">
+            Vehicle Details
+        </span>
+
+        <h2 id="modalTitle">
+            BMW 5 Series
+        </h2>
+
+        <p id="modalDescription">
+            Experience luxury, performance and technology
+            in one exceptional vehicle.
+        </p>
+
+        <div class="modal-specs">
+
+            <div>
+                <span>Engine</span>
+                <strong>2.0L Turbo</strong>
+            </div>
+
+            <div>
+                <span>Power</span>
+                <strong>255 HP</strong>
+            </div>
+
+            <div>
+                <span>Transmission</span>
+                <strong>Automatic</strong>
+            </div>
+
+            <div>
+                <span>Fuel</span>
+                <strong>Petrol</strong>
+            </div>
+
+        </div>
+
+        <a href="#contact"
+           class="btn btn-primary modal-enquiry"
+           id="modalEnquiry">
+            Enquire Now
+        </a>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
